@@ -25,12 +25,6 @@
         <a href="#policies" data-i18n="policies">Policies</a>
         <a href="#leadership" data-i18n="leadership">Leadership</a>
         <a href="#about" data-i18n="about">About</a>
-        <div class="language-menu">
-          <button type="button" id="language-menu-toggle" class="language-menu-toggle" aria-label="Open menu" aria-expanded="false">⋮</button>
-          <div id="language-menu-content" class="language-menu-content" hidden>
-            <button type="button" id="language-toggle" class="language-toggle" aria-label="Switch language">Hausa</button>
-          </div>
-        </div>
       </nav>
     </div>
   </header>
@@ -275,7 +269,12 @@
           >
           <h2 data-i18n="yakubuTitle">Yakubu Adamu, PhD</h2>
         </div>
-        <p data-i18n="yakubuIntro">A public profile of his background, career, community initiatives and stated vision for Bauchi State.</p>
+        <button type="button" class="founder-toggle" id="yakubu-toggle" aria-expanded="false" aria-controls="yakubu-content">
+      <span>View Details</span>
+      <span class="founder-toggle-icon" aria-hidden="true">+</span>
+    </button>
+    <div id="yakubu-content" hidden>
+      <p data-i18n="yakubuIntro">A public profile of his background, career, community initiatives and stated vision for Bauchi State.</p>
 
         <div class="info-grid">
           <article class="info-card">
@@ -305,6 +304,7 @@
         </div>
 
         <p class="disclaimer" data-i18n="yakubuDisclaimer">This profile distinguishes verified records, campaign statements and matters that require further independent confirmation. It does not imply that any candidate has been elected governor.</p>
+    </div>
       </div>
     </section>
 

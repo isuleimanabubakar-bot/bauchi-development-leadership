@@ -1128,3 +1128,7 @@ body::before {
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
+
+#yakubu-content[hidden], .leadership-details[hidden] {
+  display: none !important;
+}

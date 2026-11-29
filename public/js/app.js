@@ -350,7 +350,9 @@ async function loadLeadership() {
       return;
     }
 
+    let profileIndex = 0;
     data.profiles.forEach((profile) => {
+      profileIndex++;
       const card = document.createElement("article");
       card.className = "info-card";
 
@@ -371,8 +373,26 @@ async function loadLeadership() {
       const heading = document.createElement("h3");
       heading.textContent = profile.name || "Unnamed profile";
       headingRow.appendChild(heading);
-
       card.appendChild(headingRow);
+
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "founder-toggle";
+      toggle.textContent = "View Details";
+
+      const details = document.createElement("div");
+      details.className = "leadership-details";
+      details.id = `leadership-details-${profileIndex}`;
+      details.hidden = true;
+
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-controls", details.id);
+      toggle.addEventListener("click", () => {
+        const expanded = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!expanded));
+        details.hidden = expanded;
+        toggle.textContent = expanded ? "View Details" : "Hide Details";
+      });
 
       const sections = String(profile.description || "No profile description provided.")
         .split(/\n\s*\n/);
@@ -391,20 +411,21 @@ async function loadLeadership() {
           paragraph.textContent = sectionText.slice(separatorIndex + 1).trim();
 
           section.append(title, paragraph);
-          card.appendChild(section);
+          details.appendChild(section);
         } else {
           const paragraph = document.createElement("p");
           paragraph.textContent = sectionText.trim();
-          card.appendChild(paragraph);
+          details.appendChild(paragraph);
         }
       });
 
       if (profile.role) {
         const role = document.createElement("p");
         role.textContent = `Public role: ${profile.role}`;
-        card.appendChild(role);
+        details.appendChild(role);
       }
 
+      card.append(toggle, details);
       container.appendChild(card);
     });
   } catch (error) {
@@ -516,7 +537,8 @@ if (archiveToggle && archiveContent) {
 for (const [toggleId, contentId] of [
   ["government-toggle", "government-content"],
   ["policies-toggle", "policies-content"],
-  ["gallery-toggle", "gallery-content"]
+  ["gallery-toggle", "gallery-content"],
+    ["yakubu-toggle", "yakubu-content"]
 ]) {
   const toggle = document.getElementById(toggleId);
   const content = document.getElementById(contentId);
