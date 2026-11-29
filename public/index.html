@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bauchi Development & Leadership — a public information platform documenting governance, development, policies and leadership in Bauchi State.">
+  <title>Bauchi Development & Leadership</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand">
+        <img class="government-logo" src="/images/bauchi-state-logo.jpg" alt="Bauchi State Government logo">
+        <a class="brand" href="/">
+          <span>BAUCHI DEVELOPMENT<br>& LEADERSHIP</span>
+        </a>
+        <img class="brand-logo apm-logo" src="/images/apm-logo.png" alt="APM logo">
+      </div>
+      <nav>
+        <a href="#home" data-i18n="home">Home</a>
+        <a href="#government" data-i18n="government">Government</a>
+        <a href="#government-archive" data-i18n="archive">Archive</a>
+        <a href="#history" data-i18n="history">History</a>
+        <a href="#policies" data-i18n="policies">Policies</a>
+        <a href="#leadership" data-i18n="leadership">Leadership</a>
+        <a href="#about" data-i18n="about">About</a>
+        <div class="language-menu">
+          <button type="button" id="language-menu-toggle" class="language-menu-toggle" aria-label="Open menu" aria-expanded="false">⋮</button>
+          <div id="language-menu-content" class="language-menu-content" hidden>
+            <button type="button" id="language-toggle" class="language-toggle" aria-label="Switch language">Hausa</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">BAUCHI STATE • NIGERIA</p>
+        <h1 data-i18n="heroTitle">Development, Leadership<br>and Public Information</h1>
+        <p class="hero-description" data-i18n="heroDescription">
+          An information platform documenting government activities,
+          public policies, development initiatives and leadership
+          perspectives in Bauchi State.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#government" data-i18n="explore">Explore Government</a>
+          <a class="secondary-link" href="#history">Discover Bauchi History</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="container">
+        <button type="button" class="about-toggle" id="about-toggle" aria-expanded="false" aria-controls="about-content">
+          <span data-i18n="about">About</span>
+
+        </button>
+        <div id="about-content" hidden>
+        <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT THE PLATFORM</p>
+        <h2 data-i18n="aboutTitle">Informed Citizens. Documented Progress.</h2>
+        <p data-i18n="aboutDescription">
+          Bauchi Development & Leadership is an independent public
+          information and documentation platform focused on Bauchi State,
+          Nigeria. It brings together information about government
+          activities, development projects, public policies, leadership
+          and the history of the state.
+        </p>
+
+        <div class="info-grid about-grid">
+          <article class="info-card">
+            <h3 data-i18n="mission">Our Mission</h3>
+            <p data-i18n="missionText">
+              To collect, organize and present useful public information
+              about Bauchi State in a clear, accessible and responsible way.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="vision">Our Vision</h3>
+            <p data-i18n="visionText">
+              To support a more informed society through accessible records,
+              historical documentation and public awareness.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="values">Our Core Values</h3>
+            <p data-i18n="valuesText">
+              Accuracy, transparency, fairness, accountability,
+              responsible reporting and respect for different perspectives.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="standards">Editorial Standards</h3>
+            <p data-i18n="standardsText">
+              Information should be checked against credible sources.
+              Confirmed facts, official announcements, proposals and
+              political claims should be clearly distinguished.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="publicInfo">Public Information</h3>
+            <p data-i18n="publicInfoText">
+              The platform organizes government records, policies,
+              development initiatives and leadership information
+              for public reference.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="corrections">Corrections and Updates</h3>
+            <p data-i18n="correctionsText">
+              Records may be updated when reliable new information becomes
+              available. Errors should be corrected transparently.
+            </p>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light-section" id="government">
+      <div class="container">
+        <button type="button" class="founder-toggle" id="government-toggle"
+          aria-expanded="false" aria-controls="government-content">
+          <span>2019 — PRESENT | BAUCHI STATE GOVERNMENT</span>
+          <span class="founder-toggle-icon" aria-hidden="true">+</span>
+        </button>
+
+        <div id="government-content" hidden>
+          <p class="eyebrow">2019 — PRESENT</p>
+          <h2 data-i18n="governmentTitle">Bauchi State Government</h2>
+          <p data-i18n="governmentDescription">Explore documented government activities, projects, programmes and public announcements.</p>
+          <div class="info-grid">
+            <article class="info-card category-card">
+              <button type="button" class="category-toggle" id="government-activities-toggle" aria-expanded="false" aria-controls="government-activities-list">
+                <span class="category-heading" data-i18n="governmentActivities">Government Activities</span>
+                <span data-i18n="governmentActivitiesText">Reports and records of public activities and decisions.</span>
+                <span class="toggle-label" data-i18n="viewRecords">Click to view records</span>
+              </button>
+              <div class="info-grid category-records" id="government-activities-list" hidden>
+                <p data-i18n="loadingActivities">Loading government activities...</p>
+              </div>
+            </article>
+            <article class="info-card category-card">
+              <button type="button" class="category-toggle" id="development-projects-toggle" aria-expanded="false" aria-controls="development-projects-list">
+                <span class="category-heading" data-i18n="developmentProjects">Development Projects</span>
+                <span data-i18n="developmentProjectsText">Documented infrastructure and community development projects.</span>
+                <span class="toggle-label">Click to view records</span>
+              </button>
+              <div class="info-grid category-records" id="development-projects-list" hidden>
+                <p data-i18n="loadingProjects">Loading development projects...</p>
+              </div>
+            </article>
+            <article class="info-card category-card">
+              <button type="button" class="category-toggle" id="public-programmes-toggle" aria-expanded="false" aria-controls="public-programmes-list">
+                <span class="category-heading" data-i18n="publicProgrammes">Public Programmes</span>
+                <span data-i18n="publicProgrammesText">Information about government programmes and services.</span>
+                <span class="toggle-label">Click to view records</span>
+              </button>
+              <div class="info-grid category-records" id="public-programmes-list" hidden>
+                <p data-i18n="loadingProgrammes">Loading public programmes...</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section archive-section" id="government-archive">
+      <div class="container">
+        <button type="button" class="founder-toggle" id="archive-toggle"
+          aria-expanded="false" aria-controls="archive-content">
+          <span>GOVERNMENT RECORDS ARCHIVE</span>
+          <span class="founder-toggle-icon" aria-hidden="true">+</span>
+        </button>
+
+        <div id="archive-content" hidden>
+          <p class="eyebrow" data-i18n="archiveEyebrow">GOVERNMENT RECORDS ARCHIVE</p>
+          <h2 data-i18n="archiveTitle">Government Activities by Year</h2>
+          <p data-i18n="archiveDescription">Browse documented Bauchi State Government activities by year, including projects, programmes and development initiatives.</p>
+          <div class="info-grid" id="archive-years">
+            <p data-i18n="loadingArchive">Loading government archive years...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section light-section" id="projects-gallery">
+      <div class="container">
+        <button type="button" class="founder-toggle" id="gallery-toggle"
+          aria-expanded="false" aria-controls="gallery-content">
+          <span>BAUCHI STATE GOVERNMENT PROJECTS GALLERY (2019–PRESENT)</span>
+          <span class="founder-toggle-icon" aria-hidden="true">+</span>
+        </button>
+
+        <div id="gallery-content" hidden>
+          <p class="eyebrow">PROJECTS GALLERY</p>
+          <h2>Bauchi State Government Projects (2019–Present)</h2>
+          <div class="projects-gallery-grid" id="projects-gallery-grid">
+            <p>Project photographs will appear here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="history">
+      <div class="container">
+        <button type="button" class="founder-toggle" id="history-toggle"
+          aria-expanded="false" aria-controls="history-content">
+          <span>HISTORY OF BAUCHI</span>
+          <span class="founder-toggle-icon" aria-hidden="true">+</span>
+        </button>
+
+        <div id="history-content" hidden>
+          <p class="eyebrow" data-i18n="historyEyebrow">TARIHI DA GADON JIHA</p>
+          <h2 data-i18n="historyTitle">Tarihin Jihar Bauchi</h2>
+          <p data-i18n="historyDescription">Wannan sashe ya ƙunshi muhimman bayanai game da kafuwar Jihar Bauchi, masarautunta, shugabanninta da abubuwan tarihi da suka taimaka wajen gina asalin jihar.</p>
+          <div class="info-grid" id="history-list">
+            <p data-i18n="loadingHistory">Loading history records...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="policies">
+      <div class="container">
+        <button type="button" class="founder-toggle" id="policies-toggle"
+          aria-expanded="false" aria-controls="policies-content">
+          <span>PUBLIC POLICY</span>
+          <span class="founder-toggle-icon" aria-hidden="true">+</span>
+        </button>
+
+        <div id="policies-content" hidden>
+          <p class="eyebrow" data-i18n="policyEyebrow">PUBLIC POLICY</p>
+          <h2 data-i18n="policyTitle">Policies and Development Priorities</h2>
+          <p data-i18n="policyDescription">Understand policy announcements, implementation updates and their documented outcomes.</p>
+          <div class="info-grid" id="policy-list">
+            <p data-i18n="loadingPolicies">Loading policy records...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light-section" id="leadership">
+      <div class="container">
+        <p class="eyebrow" data-i18n="leadershipEyebrow">LEADERSHIP PROFILES</p>
+        <h2 data-i18n="leadershipTitle">Leadership and Public Service</h2>
+        <div class="info-grid" id="leadership-list">
+          <p data-i18n="loadingLeadership">Loading leadership profiles...</p>
+        </div>
+        <p class="disclaimer" data-i18n="disclaimer">
+          Candidate platforms and political affiliations will be clearly
+          identified and distinguished from verified government records.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="yakubu-adamu">
+      <div class="container">
+        <p class="eyebrow" data-i18n="yakubuEyebrow">GOVERNORSHIP ASPIRANT PROFILE</p>
+        <div class="yakubu-heading">
+          <img
+            class="yakubu-photo"
+            src="https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/Yakubu-Adamu.jpeg"
+            alt="Hoton Yakubu Adamu"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          >
+          <h2 data-i18n="yakubuTitle">Yakubu Adamu, PhD</h2>
+        </div>
+        <p data-i18n="yakubuIntro">A public profile of his background, career, community initiatives and stated vision for Bauchi State.</p>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <h3 data-i18n="yakubuBiography">Biography</h3>
+            <p id="yakubu-biography" data-i18n="yakubuBiographyText">Biography information will be published with source attribution.</p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="yakubuCareer">Career and Public Offices</h3>
+            <p id="yakubu-career" data-i18n="yakubuCareerText">Career history and public appointments will be listed here.</p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="yakubuPolicies">Stated Policy Priorities</h3>
+            <p id="yakubu-policies" data-i18n="yakubuPoliciesText">His publicly stated campaign priorities will be presented here.</p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="yakubuYouth">Youth and Community Initiatives</h3>
+            <p id="yakubu-youth" data-i18n="yakubuYouthText">Publicly described youth and community initiatives will be documented here.</p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="yakubuAccountability">Public Record and Verification</h3>
+            <p id="yakubu-verification" data-i18n="yakubuAccountabilityText">Claims and qualifications will be attributed to their sources, with relevant independent reporting included.</p>
+          </article>
+        </div>
+
+        <p class="disclaimer" data-i18n="yakubuDisclaimer">This profile distinguishes verified records, campaign statements and matters that require further independent confirmation. It does not imply that any candidate has been elected governor.</p>
+      </div>
+    </section>
+
+    <section class="section founder-section" id="founder">
+      <div class="container">
+        <button type="button" class="founder-toggle" id="founder-toggle"
+          aria-expanded="false" aria-controls="founder-content">
+          <span>ABOUT THE FOUNDER</span>
+          <span class="founder-toggle-icon" aria-hidden="true">+</span>
+        </button>
+
+        <div id="founder-content" hidden>
+        <p class="eyebrow" data-i18n="founderEyebrow">ABOUT THE FOUNDER</p>
+
+        <div class="founder-heading">
+          <img
+            class="founder-photo"
+            src="/images/founder.png"
+            alt="Ibrahim Suleiman Abubakar"
+            loading="lazy"
+          >
+          <div class="founder-summary">
+            <h2 data-i18n="founderTitle">IBRAHIM SULEIMAN ABUBAKAR</h2>
+            <p class="founder-alias" data-i18n="founderAlias">Also known as Ibrahim Emir</p>
+            <p class="founder-role" data-i18n="founderRole">Founder &amp; Platform Administrator</p>
+            <p data-i18n="founderFounded">BAUCHI DEVELOPMENT &amp; LEADERSHIP was established in 2026.</p>
+          </div>
+        </div>
+
+        <p class="founder-intro" data-i18n="founderIntro">
+          The founder of BAUCHI DEVELOPMENT &amp; LEADERSHIP, an independent platform dedicated to public information, documentation and civic awareness in Bauchi State.
+        </p>
+
+        <div class="info-grid founder-grid">
+          <article class="info-card">
+            <h3 data-i18n="founderEducation">Education</h3>
+            <p data-i18n="founderNursery">Nursery: Women Society Nursery School, ATBU, Bauchi.</p>
+            <p data-i18n="founderPrimary">Primary: ATBU Staff Primary School.</p>
+            <p data-i18n="founderJunior">Junior Secondary: Dolphin Maria College, Bauchi.</p>
+            <p data-i18n="founderSenior">Senior Secondary: Abuhurairah College, Bauchi.</p>
+            <p data-i18n="founderUniversity">University: Abubakar Tafawa Balewa University (ATBU), Bauchi.</p>
+            <p data-i18n="founderQualification">Completed B.Tech. in Management Information Technology, Faculty of Management Sciences.</p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="founderInterests">Interests</h3>
+            <p data-i18n="founderInterestsText">Technology, website development and entrepreneurship.</p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-i18n="founderProject">Independent Technology Project</h3>
+            <p data-i18n="founderProjectText">GOLDEN AI STUDIO — an independent project being developed by the founder.</p>
+          </article>
+
+          <article class="info-card founder-contact">
+            <h3 data-i18n="founderContact">Contact the Founder</h3>
+            <p><span data-i18n="founderEmail">Email</span>: <a href="mailto:isuleimanabubakar67@gmail.com">isuleimanabubakar67@gmail.com</a></p>
+            <p><span data-i18n="founderPhone">Phone / WhatsApp</span>: <a href="https://wa.me/2348137777094" target="_blank" rel="noopener noreferrer">+234 813 777 7094</a></p>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>BAUCHI DEVELOPMENT & LEADERSHIP</p>
+      <p data-i18n="footerDescription">Public information, documentation and civic awareness.</p>
+      <p class="copyright">© 2026 Bauchi Development & Leadership</p>
+    </div>
+  </footer>
+  <script src="/js/i18n.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

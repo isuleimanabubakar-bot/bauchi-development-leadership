@@ -1,0 +1,31 @@
+{
+  "year": 2020,
+  "title": "Bauchi State Government Activities",
+  "entries": [
+    {
+      "title": "Matakan Gwamnati kan Annobar COVID-19",
+      "description": "A shekarar 2020, gwamnatin Jihar Bauchi ta ɗauki matakai domin tunkarar annobar COVID-19. Rahotanni sun bayyana kafa kwamiti domin tsara yadda za a samar da tallafin rage raɗaɗin annobar ga al'umma, ƙarfafa tsarin gano mutanen da suka yi hulɗa da masu ɗauke da cutar, da kuma shirin samar da cibiyar gwajin COVID-19 tare da haɗin gwiwar North East Development Commission. Gwamnatin ta kuma bayyana shirinta na samar da kayan tallafi ga mazauna jihar. Waɗannan bayanai sun haɗa da matakan da aka sanar da shirye-shiryen da aka tsara; ba su tabbatar da cewa an kammala dukkan shirye-shiryen ba.",
+      "category": "Public Programmes"
+    },
+    {
+      "title": "Ƙaddamar da Shirin Gina Gidaje 2,500",
+      "description": "Gwamnatin Jihar Bauchi ta aza harsashin gina gidaje 2,500 masu araha a faɗin masarautu shida, tare da kiyasta kuɗin aikin sama da Naira biliyan 12.",
+      "category": "Development Projects"
+    },
+    {
+      "title": "Raba Kekunan Napep 1,000 da Shirin Tallafa wa Masu Sufuri",
+      "description": "Gwamnatin jihar ta ƙaddamar da shirin rabon kekunan Napep guda 1,000, tare da ware Naira miliyan 500 domin sayen motocin kasuwanci da tallafa wa direbobi ta hanyar bashi.",
+      "category": "Public Programmes"
+    },
+    {
+      "title": "Zuba Naira Miliyan 130 a Kwalejin Nursing da Midwifery",
+      "description": "An gudanar da ayyukan gyara da gini a Kwalejin Nursing da Midwifery, waɗanda suka haɗa da ɗakin taron ɗalibai, hanyoyin shiga, tankunan ruwa, dakunan kwanan ɗalibai, ɗakin karatu da ɗakin gwaje-gwaje. Rahoton ya bayyana cewa an kammala ayyukan.",
+      "category": "Government Activities"
+    },
+    {
+      "title": "Haɗin Gwiwa da UNESCO kan Koyarwa ta Na'urorin Zamani",
+      "description": "Gwamnatin jihar ta yi haɗin gwiwa da UNESCO kan shirin koyarwa ta na'urorin zamani, inda aka karɓi na'urorin koyarwa ta hannu guda 3,794 domin taimaka wa yara da masu karatun da ba na tsari ba.",
+      "category": "Public Programmes"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+.gallery-temp/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+*.bak
+public/images/Project133.webp

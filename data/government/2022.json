@@ -1,0 +1,56 @@
+{
+  "year": 2022,
+  "title": "Bauchi State Government Activities",
+  "entries": [
+    {
+      "title": "Shirin Tallafa wa Mata da Matasa",
+      "description": "Gwamnatin Jihar Bauchi ta ƙaddamar da shirin tallafa wa mata da matasa guda 1,000 a ƙananan hukumomin Warji da Ningi, ta hanyar shirin da aka ware wa kuɗi har Naira miliyan 150.",
+      "category": "Public Programmes"
+    },
+    {
+      "title": "Samar da Transfoma 32 a Ƙauyuka",
+      "description": "An samar da transfoma guda 32 masu ƙarfin 500 KVA da 300 KVA domin taimaka wa al'ummomin karkara samun damar amfani da wutar lantarki ta babban layin wutar ƙasa.",
+      "category": "Development Projects"
+    },
+    {
+      "title": "Ƙaddamar da Gina Kasuwar Zamani ta Azare",
+      "description": "Gwamnatin jihar ta ƙaddamar da aikin gina kasuwar zamani ta Azare. Tsarin kasuwar ya ƙunshi shaguna 648, wuraren sayar da kaya a fili, rumbunan ajiya, sashen kiwon kaji da ɗakunan sanyaya kaya.",
+      "category": "Development Projects"
+    },
+    {
+      "title": "Amincewa da Naira Miliyan 514 don Wutar Lantarki a Karkara",
+      "description": "Gwamnatin jihar ta amince da ware Naira miliyan 514 domin ayyukan samar da wutar lantarki a karkara. Shirin ya haɗa da mayar da al'ummomi 37 cikin tsarin wutar lantarki ta ƙasa da sayen transfoma da kayan haɗi domin al'ummomi 200.",
+      "category": "Government Activities"
+    },
+    {
+      "title": "Shirin Yaƙi da Kwararar Hamada da Zaizayar Ƙasa",
+      "description": "An samar da tsarin ayyuka tare da haɗin gwiwar masu ruwa da tsaki domin magance kwararowar hamada, sare dazuzzuka, zaizayar ƙasa da matsalolin ambaliyar ruwa a jihar.",
+      "category": "Public Programmes"
+    },
+    {
+      "title": "Ƙaddamar da Zangon Noma na 2022 da Tallafin Takin Zamani",
+      "description": "Gwamnatin jihar ta ƙaddamar da sayar da takin zamani ga manoma kan farashi mai sauƙi, inda aka sanar da farashin buhun NPK mai nauyin 50kg kan Naira 15,000, yayin da Urea yake Naira 20,000.",
+      "category": "Public Programmes"
+    },
+    {
+      "title": "Amincewa da Naira Miliyan 44 domin Rigakafin Cututtukan Dabbobi",
+      "description": "Gwamnatin jihar ta amince da Naira miliyan 44 domin yi wa dabbobi allurar rigakafi. An kuma sanar da shirin gina asibitin dabbobi na zamani a Ran Gate, Bauchi.",
+      "category": "Public Programmes"
+    },
+    {
+      "title": "Rantsar da Dokoki Guda 12",
+      "description": "Gwamnatin jihar ta sanya hannu kan dokoki guda 12, waɗanda suka haɗa da kafa hukumomi da cibiyoyi a fannoni daban-daban, ciki har da tsaro, tallafa wa matasa, yawon buɗe ido, fansho da ilimi mai zurfi.",
+      "category": "Government Activities"
+    },
+    {
+      "title": "Amincewa da Ƙarin Albashin Mafi Ƙaranci na Naira 30,000",
+      "description": "Gwamnatin jihar ta amince da aiwatar da mafi ƙarancin albashi na Naira 30,000 ga ma’aikatan gwamnati masu matakin Grade Level 7 zuwa sama, daga ranar 1 ga Disamba 2022.",
+      "category": "Government Activities"
+    },
+    {
+      "title": "Sa Hannu kan Yarjejeniyar Gina Asibitin Koyarwa na Jami’a",
+      "description": "Gwamnatin jihar ta sanya hannu kan yarjejeniyar fahimtar juna da HP Capital domin shirin kafa asibitin koyarwa mai gadaje 250. An bayyana darajar jarin shirin a matsayin dala biliyan ɗaya; yarjejeniyar ba ta tabbatar da kammala aikin ba.",
+      "category": "Development Projects"
+    }
+  ]
+}
