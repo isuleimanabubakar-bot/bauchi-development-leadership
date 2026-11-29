@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bauchi-development-leadership.onrender.com/sitemap.xml
