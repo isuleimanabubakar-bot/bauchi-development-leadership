@@ -1,28 +1,28 @@
 <!DOCTYPE html>
-<html lang="ha">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BAUCHI DEVELOPMENT & LEADERSHIP is an independent public information platform documenting governance, development, policies, history and leadership in Bauchi State, Nigeria.">
+  <meta name="description" content="BAUCHI DEVELOPMENT & LEADERSHIP is an independent public information platform documenting governance, development, policies, history and leadership in Bauchi State, Nigeria." data-i18n-content="metaDescription">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://bauchi-development-leadership.onrender.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="BAUCHI DEVELOPMENT & LEADERSHIP">
-  <meta property="og:description" content="Public information, governance, development, history and leadership in Bauchi State, Nigeria.">
+  <meta property="og:description" content="Public information, governance, development, history and leadership in Bauchi State, Nigeria." data-i18n-content="ogDescription">
   <meta property="og:url" content="https://bauchi-development-leadership.onrender.com/">
   <meta name="twitter:card" content="summary">
-  <title>BAUCHI DEVELOPMENT &amp; LEADERSHIP | Bauchi State, Nigeria</title>
+  <title data-i18n="documentTitle">BAUCHI DEVELOPMENT &amp; LEADERSHIP | Bauchi State, Nigeria</title>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-brand">
-        <img class="government-logo" src="/images/bauchi-state-logo.jpg" alt="Bauchi State Government logo">
+        <img class="government-logo" src="/images/bauchi-state-logo.jpg" alt="Bauchi State Government logo" data-i18n-alt="governmentLogoAlt">
         <a class="brand" href="/">
           <span>BAUCHI DEVELOPMENT<br>& LEADERSHIP</span>
         </a>
-        <img class="brand-logo apm-logo" src="/images/apm-logo.png" alt="APM logo">
+        <img class="brand-logo apm-logo" src="/images/apm-logo.png" alt="APM logo" data-i18n-alt="apmLogoAlt">
       </div>
       <nav>
         <a href="#home" data-i18n="home">Home</a>
@@ -32,6 +32,7 @@
         <a href="#policies" data-i18n="policies">Policies</a>
         <a href="#leadership" data-i18n="leadership">Leadership</a>
         <a href="#about" data-i18n="about">About</a>
+        <button type="button" id="language-toggle" class="language-toggle">Hausa</button>
       </nav>
     </div>
   </header>
@@ -39,7 +40,7 @@
   <main>
     <section class="hero" id="home">
       <div class="container hero-content">
-        <p class="eyebrow">BAUCHI STATE • NIGERIA</p>
+        <p class="eyebrow" data-i18n="heroEyebrow">BAUCHI STATE • NIGERIA</p>
         <h1 data-i18n="heroTitle">Development, Leadership<br>and Public Information</h1>
         <p class="hero-description" data-i18n="heroDescription">
           An information platform documenting government activities,
@@ -48,7 +49,7 @@
         </p>
         <div class="hero-actions">
           <a class="primary-link" href="#government" data-i18n="explore">Explore Government</a>
-          <a class="secondary-link" href="#history">Discover Bauchi History</a>
+          <a class="secondary-link" href="#history" data-i18n="discoverHistory">Discover Bauchi History</a>
         </div>
       </div>
     </section>
@@ -129,12 +130,12 @@
       <div class="container">
         <button type="button" class="founder-toggle" id="government-toggle"
           aria-expanded="false" aria-controls="government-content">
-          <span>2019 — PRESENT | BAUCHI STATE GOVERNMENT</span>
+          <span data-i18n="governmentSectionLabel">2019 — PRESENT | BAUCHI STATE GOVERNMENT</span>
           <span class="founder-toggle-icon" aria-hidden="true">+</span>
         </button>
 
         <div id="government-content" hidden>
-          <p class="eyebrow">2019 — PRESENT</p>
+          <p class="eyebrow" data-i18n="currentPeriod">2019 — PRESENT</p>
           <h2 data-i18n="governmentTitle">Bauchi State Government</h2>
           <p data-i18n="governmentDescription">Explore documented government activities, projects, programmes and public announcements.</p>
           <div class="info-grid">
@@ -152,7 +153,7 @@
               <button type="button" class="category-toggle" id="development-projects-toggle" aria-expanded="false" aria-controls="development-projects-list">
                 <span class="category-heading" data-i18n="developmentProjects">Development Projects</span>
                 <span data-i18n="developmentProjectsText">Documented infrastructure and community development projects.</span>
-                <span class="toggle-label">Click to view records</span>
+                <span class="toggle-label" data-i18n="viewRecords">Click to view records</span>
               </button>
               <div class="info-grid category-records" id="development-projects-list" hidden>
                 <p data-i18n="loadingProjects">Loading development projects...</p>
@@ -162,7 +163,7 @@
               <button type="button" class="category-toggle" id="public-programmes-toggle" aria-expanded="false" aria-controls="public-programmes-list">
                 <span class="category-heading" data-i18n="publicProgrammes">Public Programmes</span>
                 <span data-i18n="publicProgrammesText">Information about government programmes and services.</span>
-                <span class="toggle-label">Click to view records</span>
+                <span class="toggle-label" data-i18n="viewRecords">Click to view records</span>
               </button>
               <div class="info-grid category-records" id="public-programmes-list" hidden>
                 <p data-i18n="loadingProgrammes">Loading public programmes...</p>
@@ -177,7 +178,7 @@
       <div class="container">
         <button type="button" class="founder-toggle" id="archive-toggle"
           aria-expanded="false" aria-controls="archive-content">
-          <span>GOVERNMENT RECORDS ARCHIVE</span>
+          <span data-i18n="archiveEyebrow">GOVERNMENT RECORDS ARCHIVE</span>
           <span class="founder-toggle-icon" aria-hidden="true">+</span>
         </button>
 
@@ -197,15 +198,15 @@
       <div class="container">
         <button type="button" class="founder-toggle" id="gallery-toggle"
           aria-expanded="false" aria-controls="gallery-content">
-          <span>BAUCHI STATE GOVERNMENT PROJECTS GALLERY (2019–PRESENT)</span>
+          <span data-i18n="gallerySectionLabel">BAUCHI STATE GOVERNMENT PROJECTS GALLERY (2019–PRESENT)</span>
           <span class="founder-toggle-icon" aria-hidden="true">+</span>
         </button>
 
         <div id="gallery-content" hidden>
-          <p class="eyebrow">PROJECTS GALLERY</p>
-          <h2>Bauchi State Government Projects (2019–Present)</h2>
+          <p class="eyebrow" data-i18n="galleryEyebrow">PROJECTS GALLERY</p>
+          <h2 data-i18n="galleryTitle">Bauchi State Government Projects (2019–Present)</h2>
           <div class="projects-gallery-grid" id="projects-gallery-grid">
-            <p>Project photographs will appear here.</p>
+            <p data-i18n="galleryPlaceholder">Project photographs will appear here.</p>
           </div>
         </div>
       </div>
@@ -215,7 +216,7 @@
       <div class="container">
         <button type="button" class="founder-toggle" id="history-toggle"
           aria-expanded="false" aria-controls="history-content">
-          <span>HISTORY OF BAUCHI</span>
+          <span data-i18n="historyEyebrow">HISTORY OF BAUCHI</span>
           <span class="founder-toggle-icon" aria-hidden="true">+</span>
         </button>
 
@@ -234,7 +235,7 @@
       <div class="container">
         <button type="button" class="founder-toggle" id="policies-toggle"
           aria-expanded="false" aria-controls="policies-content">
-          <span>PUBLIC POLICY</span>
+          <span data-i18n="policyEyebrow">PUBLIC POLICY</span>
           <span class="founder-toggle-icon" aria-hidden="true">+</span>
         </button>
 
@@ -270,14 +271,14 @@
           <img
             class="yakubu-photo"
             src="https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/Yakubu-Adamu.jpeg"
-            alt="Hoton Yakubu Adamu"
+            alt="Hoton Yakubu Adamu" data-i18n-alt="yakubuPhotoAlt"
             loading="lazy"
             referrerpolicy="no-referrer"
           >
           <h2 data-i18n="yakubuTitle">Yakubu Adamu, PhD</h2>
         </div>
         <button type="button" class="founder-toggle" id="yakubu-toggle" aria-expanded="false" aria-controls="yakubu-content">
-      <span>View Details</span>
+      <span data-i18n="viewDetails">View Details</span>
       <span class="founder-toggle-icon" aria-hidden="true">+</span>
     </button>
     <div id="yakubu-content" hidden>
@@ -319,7 +320,7 @@
       <div class="container">
         <button type="button" class="founder-toggle" id="founder-toggle"
           aria-expanded="false" aria-controls="founder-content">
-          <span>ABOUT THE FOUNDER</span>
+          <span data-i18n="founderEyebrow">ABOUT THE FOUNDER</span>
           <span class="founder-toggle-icon" aria-hidden="true">+</span>
         </button>
 

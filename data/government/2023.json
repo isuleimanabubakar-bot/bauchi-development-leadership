@@ -5,32 +5,44 @@
     {
       "title": "Shirin Gina da Gyaran Hanyoyi Kilomita 200",
       "description": "Gwamnatin Jihar Bauchi ta sanar da amincewa da shirin kashe Naira biliyan 100 domin gina da gyara hanyoyi masu tsawon kilomita 200 a sassa daban-daban na jihar. Shirin ya ƙunshi manyan hanyoyi 16 da kuma gadar sama guda biyu a Wunti da Central Market.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Plan to Construct and Rehabilitate 200 Kilometres of Roads",
+      "descriptionEn": "The Bauchi State Government announced approval of a ₦100 billion plan to construct and rehabilitate 200 kilometres of roads across different parts of the state. The plan includes 16 major roads and two flyovers at Wunti and Central Market."
     },
     {
       "title": "Amincewa da Naira Biliyan 20 don Gina Gadar Sama Biyu",
       "description": "Gwamnatin jihar ta amince da ware Naira biliyan 20 domin gina gadar sama guda biyu a Wunti da Central Market a garin Bauchi, da nufin rage cunkoson ababen hawa.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Approval of ₦20 Billion for the Construction of Two Flyovers",
+      "descriptionEn": "The state government approved the allocation of ₦20 billion for the construction of two flyovers at Wunti and Central Market in Bauchi town, with the aim of reducing traffic congestion."
     },
     {
       "title": "Ƙaddamar da Shirin Shuka Bishiyoyi na 2023",
       "description": "Gwamna Bala Mohammed ya ƙaddamar da shirin shuka bishiyoyi domin yaƙi da sauyin yanayi da kwararowar hamada. Shirin ya ƙunshi dasa bishiyoyi a gefen hanya mai tsawon kilomita 12.6 daga ƙauyen Miri zuwa Mobil Roundabout (Gidan Mai).",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Launch of the 2023 Tree-Planting Programme",
+      "descriptionEn": "Governor Bala Mohammed launched a tree-planting programme to combat climate change and desertification. The programme includes planting trees along a 12.6-kilometre roadside stretch from Miri village to Mobil Roundabout (Gidan Mai)."
     },
     {
       "title": "Ƙaddamar da Shirin Inganta Ayyukan Tsarin Iyali (IntegratE 2.0)",
       "description": "An ƙaddamar da shirin haɗin gwiwa da Bill and Melinda Gates Foundation domin inganta ayyukan tsarin iyali da sauran hidimomin lafiya. Shirin zai yi aiki da masu sayar da magunguna 400 da kantunan magunguna 20 a ƙananan hukumomi 10 na jihar.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "Launch of the IntegratE 2.0 Family Planning Service Improvement Programme",
+      "descriptionEn": "A partnership programme with the Bill and Melinda Gates Foundation was launched to improve family planning services and other healthcare services. The programme is designed to work with 400 patent medicine vendors and 20 pharmacies across 10 local government areas in the state."
     },
     {
       "title": "Sakin Naira Miliyan 500 a Matsayin Gudummawar Gwamnati ga Shirin ACReSAL",
       "description": "Gwamnatin jihar ta saki Naira miliyan 500 a matsayin gudummawarta ga shirin ACReSAL, wanda aka tsara domin inganta muhalli, yaƙi da zaizayar ƙasa da hamada, da farfaɗo da rayuwar al’ummomin karkara.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "Release of ₦500 Million as the State Government's Contribution to ACReSAL",
+      "descriptionEn": "The state government released ₦500 million as its contribution to the ACReSAL programme, which is designed to improve the environment, combat erosion and desertification, and restore the livelihoods of rural communities."
     },
     {
       "title": "Ƙaddamar da Aikin Gina Hanyar Cikin Jami’ar Sa’adu Zungur",
       "description": "Gwamna Bala Mohammed ya ƙaddamar da aikin gina hanyar cikin babban harabar Jami’ar Sa’adu Zungur da ke Gadau, mai tsawon kilomita 2.6, wanda aka ware masa Naira biliyan 1.817.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Launch of the Construction of an Internal Road at Sa'adu Zungur University",
+      "descriptionEn": "Governor Bala Mohammed launched the construction of a 2.6-kilometre internal road at the main campus of Sa'adu Zungur University in Gadau. The project was allocated ₦1.817 billion."
     }
   ]
 }

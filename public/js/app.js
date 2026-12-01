@@ -1,3 +1,14 @@
+function localizedText(record, field) {
+  if (!record) return "";
+
+  const language = window.getLanguage?.() || "en";
+  const translatedField = language === "ha"
+    ? `${field}Ha`
+    : `${field}En`;
+
+  return record[translatedField] || record[field] || "";
+}
+
 async function loadProjectsGallery() {
   const container = document.getElementById("projects-gallery-grid");
   if (!container) return;
@@ -15,7 +26,7 @@ async function loadProjectsGallery() {
     container.replaceChildren();
 
     if (!Array.isArray(data.images) || data.images.length === 0) {
-      container.textContent = "No project photographs are available yet.";
+      container.textContent = t("noProjects");
       return;
     }
 
@@ -38,7 +49,7 @@ async function loadProjectsGallery() {
     const loadButton = document.createElement("button");
     loadButton.type = "button";
     loadButton.className = "primary-link gallery-load-more";
-    loadButton.textContent = "Load More Photos";
+    loadButton.textContent = t("loadMorePhotos");
 
     function showNextBatch() {
       const fragment = document.createDocumentFragment();
@@ -53,7 +64,7 @@ async function loadProjectsGallery() {
         image.src = localFiles.has(localName)
           ? "/images/projects-webp/" + localName
           : item.src;
-        image.alt = item.alt || "Bauchi State Government project photograph";
+        image.alt = item.alt || t("projectImageAlt");
         image.loading = "lazy";
         image.decoding = "async";
         image.width = 480;
@@ -69,7 +80,7 @@ async function loadProjectsGallery() {
         loadButton.remove();
       } else {
         loadButton.textContent =
-          "Load More Photos (" + (images.length - displayed) + " remaining)";
+          t("loadMorePhotos") + " (" + (images.length - displayed) + " " + t("remaining") + ")";
       }
     }
 
@@ -80,18 +91,18 @@ async function loadProjectsGallery() {
     const note = document.createElement("p");
     note.className = "gallery-source-note";
     note.textContent =
-      "Image source: Kauran Bauchi project gallery. Images are displayed as published by the source; project details have not been independently verified.";
+      t("projectSourceNote");
 
     const sourceLink = document.createElement("a");
     sourceLink.href = "https://kauranbauchi.com/key_project.php";
     sourceLink.target = "_blank";
     sourceLink.rel = "noopener noreferrer";
-    sourceLink.textContent = "View original image source";
+    sourceLink.textContent = t("viewOriginalSource");
 
     note.append(" ", sourceLink);
     container.appendChild(note);
   } catch (error) {
-    container.textContent = "Unable to load project photographs. Please try again later.";
+    container.textContent = t("loadProjectsError");
     console.error(error);
   }
 }
@@ -108,7 +119,7 @@ async function loadArchiveYears() {
     container.replaceChildren();
 
     if (!Array.isArray(data.years) || data.years.length === 0) {
-      container.textContent = "No government archive records are available yet.";
+      container.textContent = t("noArchive");
       return;
     }
 
@@ -121,7 +132,7 @@ async function loadArchiveYears() {
 
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = "View activities";
+      button.textContent = t("viewActivities");
       button.setAttribute("aria-expanded", "false");
 
       const archiveContent = document.createElement("div");
@@ -133,18 +144,18 @@ async function loadArchiveYears() {
       button.addEventListener("click", async () => {
         if (!archiveContent.hidden) {
           archiveContent.hidden = true;
-          button.textContent = "View activities";
+          button.textContent = t("viewActivities");
           button.setAttribute("aria-expanded", "false");
           return;
         }
 
         archiveContent.hidden = false;
-        button.textContent = "Hide activities";
+        button.textContent = t("hideActivities");
         button.setAttribute("aria-expanded", "true");
 
         if (loaded) return;
 
-        archiveContent.textContent = "Loading " + year + " records...";
+        archiveContent.textContent = t("loadingYearRecords") + " " + year + " " + t("records") + "...";
 
         try {
           const result = await fetch("/api/government/" + year);
@@ -154,12 +165,12 @@ async function loadArchiveYears() {
           archiveContent.replaceChildren();
 
           const title = document.createElement("h3");
-          title.textContent = archive.title || "Government Activities — " + year;
+          title.textContent = localizedText(archive, "title") || t("governmentActivities") + " — " + year;
           archiveContent.appendChild(title);
 
           if (!Array.isArray(archive.entries) || archive.entries.length === 0) {
             const empty = document.createElement("p");
-            empty.textContent = "No activity records have been added for " + year + " yet.";
+            empty.textContent = t("noActivitiesForYear") + " " + year + " " + t("yet");
             archiveContent.appendChild(empty);
           } else {
             archive.entries.forEach((entry) => {
@@ -167,10 +178,10 @@ async function loadArchiveYears() {
               item.className = "info-card";
 
               const itemTitle = document.createElement("h4");
-              itemTitle.textContent = entry.title || "Government activity";
+              itemTitle.textContent = localizedText(entry, "title") || t("governmentActivity");
 
               const description = document.createElement("p");
-              description.textContent = entry.description || "";
+              description.textContent = localizedText(entry, "description") || "";
 
               item.append(itemTitle, description);
               archiveContent.appendChild(item);
@@ -179,7 +190,7 @@ async function loadArchiveYears() {
 
           loaded = true;
         } catch (error) {
-          archiveContent.textContent = "Unable to load this year's records. Please try again.";
+          archiveContent.textContent = t("loadError");
           console.error(error);
         }
       });
@@ -188,7 +199,7 @@ async function loadArchiveYears() {
       container.appendChild(card);
     });
   } catch (error) {
-    container.textContent = "Unable to load government archive. Please try again later.";
+    container.textContent = t("loadError");
     console.error(error);
   }
 }
@@ -212,13 +223,13 @@ async function loadGovernmentCategories() {
     containers[category].hidden = true;
 
     if (toggle) {
-      toggle.addEventListener("click", () => {
+      toggle.onclick = () => {
         const opening = containers[category].hidden;
         containers[category].hidden = !opening;
         toggle.setAttribute("aria-expanded", String(opening));
         const label = toggle.querySelector(".toggle-label");
-        if (label) label.textContent = opening ? "Click to hide records" : "Click to view records";
-      });
+        if (label) label.textContent = opening ? t("hideRecords") : t("viewRecords");
+      };
     }
   }
 
@@ -258,13 +269,13 @@ async function loadGovernmentCategories() {
         item.className = "info-card";
 
         const heading = document.createElement("h4");
-        heading.textContent = entry.title || "Government record";
+        heading.textContent = localizedText(entry, "title") || t("governmentRecord");
 
         const description = document.createElement("p");
-        description.textContent = entry.description || "";
+        description.textContent = localizedText(entry, "description") || "";
 
         const yearLabel = document.createElement("small");
-        yearLabel.textContent = "Year: " + year;
+        yearLabel.textContent = t("yearLabel") + ": " + year;
 
         item.append(heading, description, yearLabel);
         container.appendChild(item);
@@ -274,14 +285,14 @@ async function loadGovernmentCategories() {
 
     for (const [category, container] of Object.entries(containers)) {
       if (totals[category] === 0) {
-        container.textContent = "No records available in this category.";
+        container.textContent = t("noRecords");
       }
     }
   } catch (error) {
     console.error(error);
 
     Object.values(containers).forEach((container) => {
-      container.textContent = "Unable to load records. Please try again.";
+      container.textContent = t("loadError");
     });
   }
 }
@@ -298,7 +309,7 @@ async function loadPolicies() {
     container.replaceChildren();
 
     if (!Array.isArray(data.policies) || data.policies.length === 0) {
-      container.textContent = "No policy records have been published yet.";
+      container.textContent = t("noPolicies");
       return;
     }
 
@@ -307,29 +318,29 @@ async function loadPolicies() {
       card.className = "info-card";
 
       const heading = document.createElement("h3");
-      heading.textContent = policy.title || "Untitled policy";
+      heading.textContent = localizedText(policy, "title") || t("untitledPolicy");
 
       const description = document.createElement("p");
-      description.textContent = policy.description || "No description provided.";
+      description.textContent = localizedText(policy, "description") || t("noDescription");
 
       card.append(heading, description);
 
       if (policy.date) {
         const date = document.createElement("p");
-        date.textContent = `Date: ${policy.date}`;
+        date.textContent = `${t("date")}: ${policy.date}`;
         card.appendChild(date);
       }
 
       if (policy.source) {
         const source = document.createElement("p");
-        source.textContent = `Source: ${policy.source}`;
+        source.textContent = `${t("source")}: ${policy.source}`;
         card.appendChild(source);
       }
 
       container.appendChild(card);
     });
   } catch (error) {
-    container.textContent = "Unable to load policy records. Please try again later.";
+    container.textContent = t("loadError");
     console.error(error);
   }
 }
@@ -346,7 +357,7 @@ async function loadLeadership() {
     container.replaceChildren();
 
     if (!Array.isArray(data.profiles) || data.profiles.length === 0) {
-      container.textContent = "No leadership profiles have been published yet.";
+      container.textContent = t("noLeadership");
       return;
     }
 
@@ -363,7 +374,7 @@ async function loadLeadership() {
         const photo = document.createElement("img");
         photo.className = "leadership-photo";
         photo.src = profile.image;
-        photo.alt = `Hoton ${profile.name || "shugaba"}`;
+        photo.alt = `${t("profilePhotoAlt")} ${profile.name || t("unnamedProfile")}`;
         photo.loading = "lazy";
         photo.referrerPolicy = "no-referrer";
         photo.onerror = () => photo.remove();
@@ -371,14 +382,14 @@ async function loadLeadership() {
       }
 
       const heading = document.createElement("h3");
-      heading.textContent = profile.name || "Unnamed profile";
+      heading.textContent = profile.name || t("unnamedProfile");
       headingRow.appendChild(heading);
       card.appendChild(headingRow);
 
       const toggle = document.createElement("button");
       toggle.type = "button";
       toggle.className = "founder-toggle";
-      toggle.textContent = "View Details";
+      toggle.textContent = t("viewDetails");
 
       const details = document.createElement("div");
       details.className = "leadership-details";
@@ -391,10 +402,10 @@ async function loadLeadership() {
         const expanded = toggle.getAttribute("aria-expanded") === "true";
         toggle.setAttribute("aria-expanded", String(!expanded));
         details.hidden = expanded;
-        toggle.textContent = expanded ? "View Details" : "Hide Details";
+        toggle.textContent = expanded ? t("viewDetails") : t("hideDetails");
       });
 
-      const sections = String(profile.description || "No profile description provided.")
+      const sections = String(localizedText(profile, "description") || t("noProfileDescription"))
         .split(/\n\s*\n/);
 
       sections.forEach((sectionText) => {
@@ -419,9 +430,9 @@ async function loadLeadership() {
         }
       });
 
-      if (profile.role) {
+      if (localizedText(profile, "role")) {
         const role = document.createElement("p");
-        role.textContent = `Public role: ${profile.role}`;
+        role.textContent = `${t("publicRole")}: ${localizedText(profile, "role")}`;
         details.appendChild(role);
       }
 
@@ -429,7 +440,7 @@ async function loadLeadership() {
       container.appendChild(card);
     });
   } catch (error) {
-    container.textContent = "Unable to load leadership profiles. Please try again later.";
+    container.textContent = t("loadError");
     console.error(error);
   }
 }
@@ -446,7 +457,7 @@ async function loadHistory() {
     container.replaceChildren();
 
     if (!Array.isArray(data.history) || data.history.length === 0) {
-      container.textContent = "No history records have been published yet.";
+      container.textContent = t("noHistory");
       return;
     }
 
@@ -455,16 +466,16 @@ async function loadHistory() {
       card.className = "info-card";
 
       const heading = document.createElement("h3");
-      heading.textContent = item.title || "Untitled history";
+      heading.textContent = localizedText(item, "title") || t("untitledHistory");
 
       const description = document.createElement("p");
-      description.textContent = item.description || "No description provided.";
+      description.textContent = localizedText(item, "description") || t("noDescription");
 
       card.append(heading, description);
       container.appendChild(card);
     });
   } catch (error) {
-    container.textContent = "Unable to load history records. Please try again later.";
+    container.textContent = t("loadError");
     console.error(error);
   }
 }
@@ -482,8 +493,8 @@ if (aboutToggle && aboutContent) {
     const label = aboutToggle.querySelector(".toggle-label");
     if (label) {
       label.textContent = isExpanded
-        ? "Danna domin ganin bayanai"
-        : "Danna domin ɓoye bayanai";
+        ? t("aboutToggleShow")
+        : t("aboutToggleHide");
     }
   });
 }
@@ -554,6 +565,15 @@ for (const [toggleId, contentId] of [
     });
   }
 }
+
+window.addEventListener("languageChanged", () => {
+  loadArchiveYears();
+  loadGovernmentCategories();
+  loadPolicies();
+  loadLeadership();
+  loadHistory();
+  loadProjectsGallery();
+});
 
 loadArchiveYears();
 loadGovernmentCategories();

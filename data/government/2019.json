@@ -5,42 +5,58 @@
     {
       "title": "Ayyukan Kwanaki 100 na Farko",
       "description": "A cikin kwanaki 100 na farko bayan hawansa mulki a ranar 29 ga Mayu 2019, gwamnatin Bala Mohammed ta bayyana fara ayyukan gina kusan kilomita 90 na hanyoyi a sassa daban-daban na Jihar Bauchi. Kwamishinan Yaɗa Labarai ya kuma bayyana ayyukan gyara da sake gina makarantu, shirin makarantar ICT ta UBEC, da gyara cibiyoyin lafiya. Waɗannan bayanai rahoton ya kawo ne daga bayanin kwamishinan gwamnati; ba dukkansu aka tabbatar da kammalawarsu a wannan lokacin ba.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "First 100 Days in Office",
+      "descriptionEn": "During the first 100 days after taking office on 29 May 2019, the Bala Mohammed administration announced the commencement of nearly 90 kilometres of road construction across different parts of Bauchi State. The Commissioner for Information also reported school renovation and reconstruction works, a UBEC ICT school programme, and improvements to healthcare facilities. These details were reported from the commissioner's statement; not all of the projects were confirmed as completed at that time."
     },
     {
       "title": "Ƙaddamar da Aikin Gyara da Faɗaɗa Ruwan Sha",
       "description": "Gwamnatin jihar ta ƙaddamar da aikin gyara da faɗaɗa tsarin samar da ruwan sha a Bauchi da kewaye, tare da tallafin Bankin Duniya na dala miliyan 65.5.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Launch of the Water Supply Rehabilitation and Expansion Project",
+      "descriptionEn": "The state government launched a project to rehabilitate and expand the water supply system in Bauchi and surrounding areas, with support of a $65.5 million World Bank facility."
     },
     {
       "title": "Raba Motocin Asibiti Guda Shida",
       "description": "Rahoton ayyukan gwamnatin jihar ya bayyana rabon motocin asibiti guda shida ga cibiyoyin lafiya, ciki har da waɗanda ke Kafin Madaki, Darazo, Gobiya, Udubo da Mashema.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "Distribution of Six Ambulances",
+      "descriptionEn": "The state government's activity report recorded the distribution of six ambulances to healthcare facilities, including those in Kafin Madaki, Darazo, Gobiya, Udubo and Mashema."
     },
     {
       "title": "Ƙaddamar da Shirin Inganta Lafiya na NSHIP",
       "description": "An ƙaddamar da shirin NSHIP a Kirfi domin inganta ayyukan cibiyoyin lafiya guda 203 a ƙananan hukumomi 10 na jihar.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Launch of the NSHIP Health Improvement Programme",
+      "descriptionEn": "The NSHIP programme was launched in Kirfi to improve services at 203 healthcare facilities across 10 local government areas of the state."
     },
     {
       "title": "Ƙaddamar da Ayyukan Gina da Gyaran Hanyoyi",
       "description": "Gwamnatin jihar ta bayyana ƙaddamar da ayyukan gina da gyaran hanyoyi a birnin Bauchi da wasu ƙananan hukumomi, ciki har da hanyar Gombe zuwa Maiduguri Bypass da Sabon Kaura zuwa Jos Bypass.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Launch of Road Construction and Rehabilitation Projects",
+      "descriptionEn": "The state government announced the launch of road construction and rehabilitation projects in Bauchi metropolis and other local government areas, including the Gombe Road to Maiduguri Bypass and Sabon Kaura to Jos Bypass routes."
     },
     {
       "title": "Samar da Takin Zamani da Kayan Aikin Noma",
       "description": "Gwamnatin jihar ta sayo sama da tan 6,000 na taki domin zangon noman 2019. An kuma bayyana shirin sayar da buhun taki mai nauyin kilo 50 kan Naira 5,500 da samar da injinan feshi guda 3,000 domin tallafa wa manoma.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Provision of Fertiliser and Agricultural Equipment",
+      "descriptionEn": "The state government procured more than 6,000 tonnes of fertiliser for the 2019 farming season. It also announced plans to sell a 50kg bag of fertiliser for ₦5,500 and provide 3,000 spraying machines to support farmers."
     },
     {
       "title": "Tallafin Kayan Koyo ga Makarantun Firamare",
       "description": "Rahoton ya bayyana tallafin Naira miliyan 600 daga USAID domin samar da kayan koyo da inganta tsarin bayanan malamai, tare da shirin tallafin UBEC na shekarar 2019.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Learning Materials Support for Primary Schools",
+      "descriptionEn": "The report recorded ₦600 million in USAID support for the provision of learning materials and improvement of the teachers' information system, alongside the 2019 UBEC intervention programme."
     },
     {
       "title": "Ayyukan SDGs a Makarantu da Cibiyoyin Lafiya",
       "description": "Gwamnatin jihar ta bayyana bayar da kwangilar ayyuka 16 ƙarƙashin shirin SDGs, waɗanda suka haɗa da gyaran makarantu, samar da kayan ɗakunan karatu da gyaran rijiyoyin burtsatse masu amfani da hasken rana.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "SDG Projects in Schools and Healthcare Facilities",
+      "descriptionEn": "The state government announced the award of 16 contracts under the SDG programme. The projects included school renovations, provision of library materials and rehabilitation of solar-powered boreholes."
     }
   ]
 }

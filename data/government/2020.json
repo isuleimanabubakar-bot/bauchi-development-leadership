@@ -5,27 +5,37 @@
     {
       "title": "Matakan Gwamnati kan Annobar COVID-19",
       "description": "A shekarar 2020, gwamnatin Jihar Bauchi ta ɗauki matakai domin tunkarar annobar COVID-19. Rahotanni sun bayyana kafa kwamiti domin tsara yadda za a samar da tallafin rage raɗaɗin annobar ga al'umma, ƙarfafa tsarin gano mutanen da suka yi hulɗa da masu ɗauke da cutar, da kuma shirin samar da cibiyar gwajin COVID-19 tare da haɗin gwiwar North East Development Commission. Gwamnatin ta kuma bayyana shirinta na samar da kayan tallafi ga mazauna jihar. Waɗannan bayanai sun haɗa da matakan da aka sanar da shirye-shiryen da aka tsara; ba su tabbatar da cewa an kammala dukkan shirye-shiryen ba.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Government Measures in Response to the COVID-19 Pandemic",
+      "descriptionEn": "In 2020, the Bauchi State Government took steps to respond to the COVID-19 pandemic. Reports described the establishment of a committee to plan relief support for residents, strengthening contact-tracing arrangements, and plans to establish a COVID-19 testing centre in partnership with the North East Development Commission. The government also announced plans to provide relief materials to residents. These records include announced measures and proposed plans; they do not confirm that every proposal was completed."
     },
     {
       "title": "Ƙaddamar da Shirin Gina Gidaje 2,500",
       "description": "Gwamnatin Jihar Bauchi ta aza harsashin gina gidaje 2,500 masu araha a faɗin masarautu shida, tare da kiyasta kuɗin aikin sama da Naira biliyan 12.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Launch of a 2,500-Housing Programme",
+      "descriptionEn": "The Bauchi State Government laid the foundation for the construction of 2,500 affordable houses across the state's six emirates, with the project cost estimated at over ₦12 billion."
     },
     {
       "title": "Raba Kekunan Napep 1,000 da Shirin Tallafa wa Masu Sufuri",
       "description": "Gwamnatin jihar ta ƙaddamar da shirin rabon kekunan Napep guda 1,000, tare da ware Naira miliyan 500 domin sayen motocin kasuwanci da tallafa wa direbobi ta hanyar bashi.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Distribution of 1,000 Tricycles and Support Programme for Transport Operators",
+      "descriptionEn": "The state government launched a programme to distribute 1,000 tricycles and allocated ₦500 million for the purchase of commercial vehicles and the provision of loans to drivers."
     },
     {
       "title": "Zuba Naira Miliyan 130 a Kwalejin Nursing da Midwifery",
       "description": "An gudanar da ayyukan gyara da gini a Kwalejin Nursing da Midwifery, waɗanda suka haɗa da ɗakin taron ɗalibai, hanyoyin shiga, tankunan ruwa, dakunan kwanan ɗalibai, ɗakin karatu da ɗakin gwaje-gwaje. Rahoton ya bayyana cewa an kammala ayyukan.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "Investment of ₦130 Million in the College of Nursing and Midwifery",
+      "descriptionEn": "Renovation and construction works were carried out at the College of Nursing and Midwifery. The projects included a students' conference hall, access roads, water tanks, student hostels, a library and a laboratory. The report stated that the works had been completed."
     },
     {
       "title": "Haɗin Gwiwa da UNESCO kan Koyarwa ta Na'urorin Zamani",
       "description": "Gwamnatin jihar ta yi haɗin gwiwa da UNESCO kan shirin koyarwa ta na'urorin zamani, inda aka karɓi na'urorin koyarwa ta hannu guda 3,794 domin taimaka wa yara da masu karatun da ba na tsari ba.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Partnership with UNESCO on Digital Learning",
+      "descriptionEn": "The state government partnered with UNESCO on a digital learning programme and received 3,794 mobile learning devices to support children and learners in non-formal education."
     }
   ]
 }

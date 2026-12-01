@@ -3,99 +3,147 @@
   "history": [
     {
       "title": "Ƙirƙirar Jihar Bauchi",
-      "description": "An ƙirƙiri Jihar Bauchi a ranar 3 ga Fabrairu, 1976, a lokacin mulkin soja na Janar Murtala Ramat Mohammed. A lokacin ƙirƙirarta, jihar ta ƙunshi yankunan Bauchi da Gombe na yanzu."
+      "description": "An ƙirƙiri Jihar Bauchi a ranar 3 ga Fabrairu, 1976, a lokacin mulkin soja na Janar Murtala Ramat Mohammed. A lokacin ƙirƙirarta, jihar ta ƙunshi yankunan Bauchi da Gombe na yanzu.",
+      "titleEn": "Creation of Bauchi State",
+      "descriptionEn": "Bauchi State was created on 3 February 1976, during the military administration of General Murtala Ramat Mohammed. At its creation, the state comprised the areas that are now Bauchi and Gombe States."
     },
     {
       "title": "Fitar da Jihar Gombe",
-      "description": "A ranar 1 ga Oktoba, 1996, aka ƙirƙiri Jihar Gombe daga tsohuwar Jihar Bauchi a lokacin mulkin Janar Sani Abacha. Tun daga wannan lokaci, Bauchi ta ci gaba da kasancewa jiha mai zaman kanta da babban birninta a garin Bauchi."
+      "description": "A ranar 1 ga Oktoba, 1996, aka ƙirƙiri Jihar Gombe daga tsohuwar Jihar Bauchi a lokacin mulkin Janar Sani Abacha. Tun daga wannan lokaci, Bauchi ta ci gaba da kasancewa jiha mai zaman kanta da babban birninta a garin Bauchi.",
+      "titleEn": "Creation of Gombe State",
+      "descriptionEn": "On 1 October 1996, Gombe State was created from the former Bauchi State during the administration of General Sani Abacha. Since then, Bauchi has continued as a separate state, with Bauchi town as its capital."
     },
     {
       "title": "Babban Birnin Jihar",
-      "description": "Birnin Bauchi shi ne babban birnin jihar, kuma cibiyar gudanar da harkokin gwamnati da dama."
+      "description": "Birnin Bauchi shi ne babban birnin jihar, kuma cibiyar gudanar da harkokin gwamnati da dama.",
+      "titleEn": "State Capital",
+      "descriptionEn": "Bauchi city is the capital of the state and serves as a centre for many government administrative activities."
     },
     {
       "title": "Sarakunan Masarautar Bauchi da Shekarun Mulkinsu",
-      "description": "1. Malam Yakubu — 1805–1845\n2. Ibrahim Dan Yakubu — 1845–1877\n3. Usman Dan Ibrahim — 1877–1883\n4. Umaru Dan Salmanu — 1883–1902\n5. Muhammadu Mu’allayidi Dan Ibrahim — 1902 (ya yi watanni kaɗan)\n6. Hassan Dan Mamudu — 1903–1907\n7. Ya’qubu II Dan Usman — 1907–1941\n8. Yakubu III Dan Umaru — 1941–1954\n9. Adamu Jumba — 1955–1982\n10. Dr. Sulaiman Adamu — 1982–2010\n11. Dr. Rilwanu Sulaiman Adamu — 2010–yanzu"
+      "description": "1. Malam Yakubu — 1805–1845\n2. Ibrahim Dan Yakubu — 1845–1877\n3. Usman Dan Ibrahim — 1877–1883\n4. Umaru Dan Salmanu — 1883–1902\n5. Muhammadu Mu’allayidi Dan Ibrahim — 1902 (ya yi watanni kaɗan)\n6. Hassan Dan Mamudu — 1903–1907\n7. Ya’qubu II Dan Usman — 1907–1941\n8. Yakubu III Dan Umaru — 1941–1954\n9. Adamu Jumba — 1955–1982\n10. Dr. Sulaiman Adamu — 1982–2010\n11. Dr. Rilwanu Sulaiman Adamu — 2010–yanzu",
+      "titleEn": "Emirs of Bauchi and Their Reigns",
+      "descriptionEn": "1. Malam Yakubu — 1805–1845\n2. Ibrahim Dan Yakubu — 1845–1877\n3. Usman Dan Ibrahim — 1877–1883\n4. Umaru Dan Salmanu — 1883–1902\n5. Muhammadu Mu’allayidi Dan Ibrahim — 1902 (reigned for a few months)\n6. Hassan Dan Mamudu — 1903–1907\n7. Ya’qubu II Dan Usman — 1907–1941\n8. Yakubu III Dan Umaru — 1941–1954\n9. Adamu Jumba — 1955–1982\n10. Dr. Sulaiman Adamu — 1982–2010\n11. Dr. Rilwanu Sulaiman Adamu — 2010–present"
     },
     {
       "title": "Kafuwar Masarautar Bauchi",
-      "description": "Malam Yakubu ne ya kafa Masarautar Bauchi a farkon ƙarni na 19. Ana danganta kafuwar garin Bauchi da shekarar 1809."
+      "description": "Malam Yakubu ne ya kafa Masarautar Bauchi a farkon ƙarni na 19. Ana danganta kafuwar garin Bauchi da shekarar 1809.",
+      "titleEn": "Founding of the Bauchi Emirate",
+      "descriptionEn": "Malam Yakubu founded the Bauchi Emirate in the early 19th century. The founding of Bauchi town is commonly associated with the year 1809."
     },
     {
       "title": "Zuwan Turawan Mulkin Mallaka",
-      "description": "A shekarar 1902, sojojin Birtaniya suka mamaye Bauchi. Wannan ya kawo sauyi a tsarin shugabanci da gudanarwar masarautar."
+      "description": "A shekarar 1902, sojojin Birtaniya suka mamaye Bauchi. Wannan ya kawo sauyi a tsarin shugabanci da gudanarwar masarautar.",
+      "titleEn": "Arrival of British Colonial Rule",
+      "descriptionEn": "In 1902, British forces occupied Bauchi. This brought changes to the emirate's leadership and administrative system."
     },
     {
       "title": "Bauchi a Jihar Arewa maso Gabas",
-      "description": "A shekarar 1967, bayan sauyin tsarin jihohin Najeriya, yankin Bauchi ya shiga cikin sabuwar Jihar Arewa maso Gabas."
+      "description": "A shekarar 1967, bayan sauyin tsarin jihohin Najeriya, yankin Bauchi ya shiga cikin sabuwar Jihar Arewa maso Gabas.",
+      "titleEn": "Bauchi in the North-Eastern State",
+      "descriptionEn": "In 1967, following Nigeria's state restructuring, the Bauchi area became part of the newly created North-Eastern State."
     },
     {
       "title": "Kafa Yankari Game Reserve",
-      "description": "An kafa Yankari Game Reserve a shekarar 1956 domin kare namun daji da muhalli. Yankin yana kudancin tsakiyar Jihar Bauchi."
+      "description": "An kafa Yankari Game Reserve a shekarar 1956 domin kare namun daji da muhalli. Yankin yana kudancin tsakiyar Jihar Bauchi.",
+      "titleEn": "Establishment of Yankari Game Reserve",
+      "descriptionEn": "Yankari Game Reserve was established in 1956 to protect wildlife and the natural environment. It is located in the south-central part of Bauchi State."
     },
     {
       "title": "Buɗe Yankari ga Jama'a",
-      "description": "An buɗe Yankari Game Reserve ga jama'a a ranar 1 ga Disamba, 1962, domin yawon buɗe ido da kallon namun daji."
+      "description": "An buɗe Yankari Game Reserve ga jama'a a ranar 1 ga Disamba, 1962, domin yawon buɗe ido da kallon namun daji.",
+      "titleEn": "Opening of Yankari to the Public",
+      "descriptionEn": "Yankari Game Reserve was opened to the public on 1 December 1962 for tourism and wildlife viewing."
     },
     {
       "title": "Mayar da Yankari National Park",
-      "description": "A shekarar 1991, aka mayar da Yankari Game Reserve zuwa matsayin National Park."
+      "description": "A shekarar 1991, aka mayar da Yankari Game Reserve zuwa matsayin National Park.",
+      "titleEn": "Conversion of Yankari into a National Park",
+      "descriptionEn": "In 1991, Yankari Game Reserve was converted to National Park status."
     },
     {
       "title": "Wikki Warm Spring",
-      "description": "Wikki Warm Spring na cikin fitattun wuraren halitta a Yankari, kuma yana daga cikin abubuwan da suka sa yankin ya shahara wajen yawon buɗe ido."
+      "description": "Wikki Warm Spring na cikin fitattun wuraren halitta a Yankari, kuma yana daga cikin abubuwan da suka sa yankin ya shahara wajen yawon buɗe ido.",
+      "titleEn": "Wikki Warm Spring",
+      "descriptionEn": "Wikki Warm Spring is one of the notable natural attractions in Yankari and is among the features that have made the area popular for tourism."
     },
     {
       "title": "Kafuwar Masarautar Katagum",
-      "description": "An danganta kafuwar Masarautar Katagum da Malam Zaki, wanda aka fi sani da Ibrahim Zakiyul Kalbi. Britannica ta bayyana cewa an kafa masarautar kusan 1809, sannan aka kafa garin Katagum a shekarar 1814."
+      "description": "An danganta kafuwar Masarautar Katagum da Malam Zaki, wanda aka fi sani da Ibrahim Zakiyul Kalbi. Britannica ta bayyana cewa an kafa masarautar kusan 1809, sannan aka kafa garin Katagum a shekarar 1814.",
+      "titleEn": "Founding of the Katagum Emirate",
+      "descriptionEn": "The founding of the Katagum Emirate is associated with Malam Zaki, also known as Ibrahim Zakiyul Kalbi. Britannica states that the emirate was established around 1809, while Katagum town was founded in 1814."
     },
     {
       "title": "Yaƙin Katagum da Bornu",
-      "description": "A shekarar 1826, sojojin Bornu sun tilasta ficewar Fulani daga garin Katagum na ɗan lokaci. Sarkin Katagum Dan Kauwa da Sarkin Bauchi Yakubu sun jagoranci yaƙin da ya taimaka wajen dawo da yankin ƙarƙashin Fulani."
+      "description": "A shekarar 1826, sojojin Bornu sun tilasta ficewar Fulani daga garin Katagum na ɗan lokaci. Sarkin Katagum Dan Kauwa da Sarkin Bauchi Yakubu sun jagoranci yaƙin da ya taimaka wajen dawo da yankin ƙarƙashin Fulani.",
+      "titleEn": "Katagum-Bornu War",
+      "descriptionEn": "In 1826, Bornu forces temporarily forced the Fulani out of Katagum town. The Emir of Katagum, Dan Kauwa, and the Emir of Bauchi, Yakubu, led the campaign that helped restore Fulani control of the area."
     },
     {
       "title": "Mayar da Hedikwatar Katagum zuwa Azare",
-      "description": "A shekarar 1916, aka mayar da hedikwatar Masarautar Katagum zuwa garin Azare."
+      "description": "A shekarar 1916, aka mayar da hedikwatar Masarautar Katagum zuwa garin Azare.",
+      "titleEn": "Relocation of Katagum Headquarters to Azare",
+      "descriptionEn": "In 1916, the headquarters of the Katagum Emirate was relocated to Azare."
     },
     {
       "title": "Katagum a Lardin Bauchi",
-      "description": "A shekarar 1926, Masarautar Katagum ta shiga cikin Lardin Bauchi bayan sauye-sauyen tsarin mulkin mallaka."
+      "description": "A shekarar 1926, Masarautar Katagum ta shiga cikin Lardin Bauchi bayan sauye-sauyen tsarin mulkin mallaka.",
+      "titleEn": "Katagum in Bauchi Province",
+      "descriptionEn": "In 1926, the Katagum Emirate became part of Bauchi Province following changes to the colonial administrative structure."
     },
     {
       "title": "Kafuwar Masarautar Misau",
-      "description": "A shekarar 1831, Sultan na Sokoto ya sanya Misau ƙarƙashin Mamman Manga, wanda ake dangantawa da kafa Masarautar Misau."
+      "description": "A shekarar 1831, Sultan na Sokoto ya sanya Misau ƙarƙashin Mamman Manga, wanda ake dangantawa da kafa Masarautar Misau.",
+      "titleEn": "Founding of the Misau Emirate",
+      "descriptionEn": "In 1831, the Sultan of Sokoto placed Misau under Mamman Manga, who is associated with the founding of the Misau Emirate."
     },
     {
       "title": "Gina Katangar Garin Misau",
-      "description": "A lokacin mulkin Sarkin Ahmadu daga 1833 zuwa 1850, aka gina katangar garin Misau."
+      "description": "A lokacin mulkin Sarkin Ahmadu daga 1833 zuwa 1850, aka gina katangar garin Misau.",
+      "titleEn": "Construction of the Misau Town Wall",
+      "descriptionEn": "During the reign of Emir Ahmadu, from 1833 to 1850, the town wall of Misau was constructed."
     },
     {
       "title": "Mulkin Sarkin Sale na Misau",
-      "description": "Sarkin Sale ya yi mulkin Masarautar Misau daga shekarar 1860 zuwa 1886."
+      "description": "Sarkin Sale ya yi mulkin Masarautar Misau daga shekarar 1860 zuwa 1886.",
+      "titleEn": "Reign of Emir Sale of Misau",
+      "descriptionEn": "Emir Sale ruled the Misau Emirate from 1860 to 1886."
     },
     {
       "title": "Sauyin Matsayin Masarautar Misau",
-      "description": "A shekarar 1904, aka haɗa Misau da Katagum. A shekarar 1907, aka dawo da 'yancin Misau a matsayin masarauta mai zaman kanta."
+      "description": "A shekarar 1904, aka haɗa Misau da Katagum. A shekarar 1907, aka dawo da 'yancin Misau a matsayin masarauta mai zaman kanta.",
+      "titleEn": "Change in the Status of the Misau Emirate",
+      "descriptionEn": "In 1904, Misau was merged with Katagum. In 1907, Misau's independence as a separate emirate was restored."
     },
     {
       "title": "Misau a Lardin Bauchi",
-      "description": "A shekarar 1926, aka mayar da Masarautar Misau cikin Lardin Bauchi."
+      "description": "A shekarar 1926, aka mayar da Masarautar Misau cikin Lardin Bauchi.",
+      "titleEn": "Misau in Bauchi Province",
+      "descriptionEn": "In 1926, the Misau Emirate was incorporated into Bauchi Province."
     },
     {
       "title": "Daular Kanem-Borno",
-      "description": "Daular Kanem-Borno ta kasance ɗaya daga cikin manyan daulolin Afirka. Ta samo asali tun kusan ƙarni na 9, kuma ta mamaye yankunan da suka haɗa da arewa maso gabashin Najeriya da yankin tafkin Chadi."
+      "description": "Daular Kanem-Borno ta kasance ɗaya daga cikin manyan daulolin Afirka. Ta samo asali tun kusan ƙarni na 9, kuma ta mamaye yankunan da suka haɗa da arewa maso gabashin Najeriya da yankin tafkin Chadi.",
+      "titleEn": "The Kanem-Borno Empire",
+      "descriptionEn": "The Kanem-Borno Empire was one of the major empires in Africa. Its origins date back to around the 9th century, and it controlled territories that included parts of north-eastern Nigeria and the Lake Chad region."
     },
     {
       "title": "Malam Zaki da Yaƙin Ngazargamu",
-      "description": "A shekarar 1812, Malam Zaki, wanda ya kafa Katagum, ya jagoranci yaƙi tare da kai hari kan Ngazargamu, tsohon babban birnin Daular Borno."
+      "description": "A shekarar 1812, Malam Zaki, wanda ya kafa Katagum, ya jagoranci yaƙi tare da kai hari kan Ngazargamu, tsohon babban birnin Daular Borno.",
+      "titleEn": "Malam Zaki and the Battle of Ngazargamu",
+      "descriptionEn": "In 1812, Malam Zaki, the founder of Katagum, led a campaign and attacked Ngazargamu, the former capital of the Bornu Empire."
     },
     {
       "title": "Malam Zaki da Sarautar Sarkin Bornu",
-      "description": "Bayan nasarorin da ya samu a yaƙe-yaƙensa, Usman ɗan Fodio ya ba Malam Zaki sarautar Sarkin Bornu."
+      "description": "Bayan nasarorin da ya samu a yaƙe-yaƙensa, Usman ɗan Fodio ya ba Malam Zaki sarautar Sarkin Bornu.",
+      "titleEn": "Malam Zaki and the Title of Sarkin Bornu",
+      "descriptionEn": "Following his military successes, Usman dan Fodio conferred on Malam Zaki the title of Sarkin Bornu."
     },
     {
       "title": "Kasuwanci tsakanin Borno da Yankunan Makwabta",
-      "description": "Daular Kanem-Borno ta kasance muhimmiyar cibiyar kasuwanci tsakanin Arewacin Afirka da yankunan kudancin Sahara. Hanyoyin kasuwanci sun taimaka wajen yaɗuwar kayayyaki da hulɗar al'adu a yankin."
+      "description": "Daular Kanem-Borno ta kasance muhimmiyar cibiyar kasuwanci tsakanin Arewacin Afirka da yankunan kudancin Sahara. Hanyoyin kasuwanci sun taimaka wajen yaɗuwar kayayyaki da hulɗar al'adu a yankin.",
+      "titleEn": "Trade between Borno and Neighbouring Regions",
+      "descriptionEn": "The Kanem-Borno Empire was an important centre of trade between North Africa and the regions south of the Sahara. Trade routes supported the exchange of goods and cultural interaction across the region."
     }
   ]
 }

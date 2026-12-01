@@ -1,5 +1,12 @@
 const translations = {
   en: {
+    documentTitle: "BAUCHI DEVELOPMENT & LEADERSHIP | Bauchi State, Nigeria",
+    metaDescription: "BAUCHI DEVELOPMENT & LEADERSHIP is an independent public information platform documenting governance, development, policies, history and leadership in Bauchi State, Nigeria.",
+    ogDescription: "Public information, governance, development, history and leadership in Bauchi State, Nigeria.",
+    governmentLogoAlt: "Bauchi State Government logo",
+    apmLogoAlt: "APM logo",
+    yakubuPhotoAlt: "Photo of Yakubu Adamu",
+    heroEyebrow: "BAUCHI STATE • NIGERIA",
     home: "Home",
     government: "Government",
     archive: "Archive",
@@ -25,6 +32,13 @@ const translations = {
     publicInfoText: "The platform organizes government records, policies, development initiatives and leadership information for public reference.",
     corrections: "Corrections and Updates",
     correctionsText: "Records may be updated when reliable new information becomes available. Errors should be corrected transparently.",
+    governmentSectionLabel: "2019 — PRESENT | BAUCHI STATE GOVERNMENT",
+    currentPeriod: "2019 — PRESENT",
+    gallerySectionLabel: "BAUCHI STATE GOVERNMENT PROJECTS GALLERY (2019–PRESENT)",
+    galleryEyebrow: "PROJECTS GALLERY",
+    galleryTitle: "Bauchi State Government Projects (2019–Present)",
+    galleryPlaceholder: "Project photographs will appear here.",
+    discoverHistory: "Discover Bauchi History",
     governmentTitle: "Bauchi State Government",
     governmentDescription: "Explore documented government activities, projects, programmes and public announcements.",
     governmentActivities: "Government Activities",
@@ -90,6 +104,50 @@ const translations = {
     founderContact: "Contact the Founder",
     founderEmail: "Email",
     founderPhone: "Phone / WhatsApp",
+    footerDescription: "Public information, documentation and civic awareness.",
+    publicRole: "Public role",
+    year: "Year",
+    date: "Date",
+    source: "Source",
+    noArchive: "No government archive records are available yet.",
+    noRecords: "No records available in this category.",
+    noHistory: "No history records have been published yet.",
+    noPolicies: "No policy records have been published yet.",
+    noLeadership: "No leadership profiles have been published yet.",
+    noDescription: "No description provided.",
+    noProjects: "No project photographs are available yet.",
+    loadMorePhotos: "Load More Photos",
+    remaining: "remaining",
+    projectImageAlt: "Bauchi State Government project photograph",
+    profilePhotoAlt: "Photo of",
+    projectSourceNote: "Image source: Kauran Bauchi project gallery. Images are displayed as published by the source; project details have not been independently verified.",
+    viewOriginalSource: "View original image source",
+    loadProjectsError: "Unable to load project photographs. Please try again later.",
+    loadingYearRecords: "Loading records for",
+    records: "records",
+    noActivitiesForYear: "No activity records have been added for",
+    yet: "yet.",
+    governmentActivity: "Government activity",
+    governmentRecord: "Government record",
+    yearLabel: "Year",
+    untitledPolicy: "Untitled policy",
+    untitledHistory: "Untitled history",
+    unnamedProfile: "Unnamed profile",
+    viewDetails: "View Details",
+    hideDetails: "Hide Details",
+    noProfileDescription: "No profile description provided.",
+    aboutToggleShow: "Click to view information",
+    aboutToggleHide: "Click to hide information",
+    loadError: "Unable to load records. Please try again later."
+  },
+  ha: {
+    documentTitle: "BAUCHI DEVELOPMENT & LEADERSHIP | Jihar Bauchi, Najeriya",
+    metaDescription: "BAUCHI DEVELOPMENT & LEADERSHIP dandali ne mai zaman kansa da ke tattara bayanai kan shugabanci, ci gaba, manufofi, tarihi da ayyukan gwamnati a Jihar Bauchi, Najeriya.",
+    ogDescription: "Bayanan jama’a, shugabanci, ci gaba, tarihi da manufofi a Jihar Bauchi, Najeriya.",
+    governmentLogoAlt: "Tambarin Gwamnatin Jihar Bauchi",
+    apmLogoAlt: "Tambarin APM",
+    yakubuPhotoAlt: "Hoton Yakubu Adamu",
+    heroEyebrow: "JIHAR BAUCHI • NAJERIYA",
     founderEyebrow: "GAME DA MAƘARƊI",
     founderTitle: "IBRAHIM SULEIMAN ABUBAKAR",
     founderAlias: "Wanda aka fi sani da Ibrahim Emir",
@@ -110,20 +168,6 @@ const translations = {
     founderContact: "Tuntuɓi Wanda Ya Kafa Dandali",
     founderEmail: "Imel",
     founderPhone: "Waya / WhatsApp",
-    footerDescription: "Public information, documentation and civic awareness.",
-    publicRole: "Public role",
-    year: "Year",
-    date: "Date",
-    source: "Source",
-    noArchive: "No government archive records are available yet.",
-    noRecords: "No records available in this category.",
-    noHistory: "No history records have been published yet.",
-    noPolicies: "No policy records have been published yet.",
-    noLeadership: "No leadership profiles have been published yet.",
-    noDescription: "No description provided.",
-    loadError: "Unable to load records. Please try again later."
-  },
-  ha: {
     home: "Gida",
     government: "Gwamnati",
     archive: "Taskar Ayyuka",
@@ -149,6 +193,13 @@ const translations = {
     publicInfoText: "Dandalin yana tsara bayanan gwamnati, manufofi, ayyukan ci gaba da bayanan shugabanci domin amfanin jama'a.",
     corrections: "Gyare-gyare da Sabuntawa",
     correctionsText: "Ana iya sabunta bayanai idan an samu sahihan sababbin bayanai. Ya kamata a gyara kurakurai cikin gaskiya da bayyananniyar hanya.",
+    governmentSectionLabel: "2019 — ZUWA YANZU | GWAMNATIN JIHAR BAUCHI",
+    currentPeriod: "2019 — ZUWA YANZU",
+    gallerySectionLabel: "TASKAR HOTUNAN AYYUKAN GWAMNATIN JIHAR BAUCHI (2019–ZUWA YANZU)",
+    galleryEyebrow: "TASKAR HOTUNAN AYYUKA",
+    galleryTitle: "Ayyukan Gwamnatin Jihar Bauchi (2019–Zuwa Yanzu)",
+    galleryPlaceholder: "Hotunan ayyuka za su bayyana a nan.",
+    discoverHistory: "Koyi Tarihin Bauchi",
     governmentTitle: "Gwamnatin Jihar Bauchi",
     governmentDescription: "Bincika bayanan ayyukan gwamnati, manyan ayyuka, shirye-shirye da sanarwar jama'a.",
     governmentActivities: "Ayyukan Gwamnati",
@@ -205,11 +256,34 @@ const translations = {
     noPolicies: "Ba a wallafa bayanan manufofi ba tukuna.",
     noLeadership: "Ba a wallafa bayanan shugabanni ba tukuna.",
     noDescription: "Ba a bayar da bayanin ba.",
+    noProjects: "Ba a samu hotunan ayyukan ba tukuna.",
+    loadMorePhotos: "Duba ƙarin hotuna",
+    remaining: "sun rage",
+    projectImageAlt: "Hoton aikin Gwamnatin Jihar Bauchi",
+    profilePhotoAlt: "Hoton",
+    projectSourceNote: "Tushen hoto: Taskar hotunan ayyukan Kauran Bauchi. An nuna hotunan yadda tushen ya wallafa su; ba a tantance bayanan ayyukan da kansu ba.",
+    viewOriginalSource: "Duba asalin tushen hoton",
+    loadProjectsError: "An kasa ɗora hotunan ayyukan. Da fatan za a sake gwadawa.",
+    loadingYearRecords: "Ana ɗora bayanan shekarar",
+    records: "bayanai",
+    noActivitiesForYear: "Ba a ƙara bayanan ayyuka na shekarar",
+    yet: "ba tukuna.",
+    governmentActivity: "Aikin gwamnati",
+    governmentRecord: "Bayanan gwamnati",
+    yearLabel: "Shekara",
+    untitledPolicy: "Manufar da ba a sanya wa suna ba",
+    untitledHistory: "Tarihin da ba a sanya wa suna ba",
+    unnamedProfile: "Bayanan mutumin da ba a ambaci sunansa ba",
+    viewDetails: "Duba cikakkun bayanai",
+    hideDetails: "Rufe cikakkun bayanai",
+    noProfileDescription: "Ba a bayar da bayanin wannan mutum ba.",
+    aboutToggleShow: "Danna domin ganin bayanai",
+    aboutToggleHide: "Danna domin ɓoye bayanai",
     loadError: "An kasa ɗora bayanai. Da fatan za a sake gwadawa."
   }
 };
 
-let currentLanguage = "ha";
+let currentLanguage = "en";
 
 try {
   const savedLanguage = localStorage.getItem("bauchi-language");
@@ -231,6 +305,20 @@ function applyLanguage() {
     const key = element.getAttribute("data-i18n");
     if (translations[currentLanguage][key]) {
       element.textContent = translations[currentLanguage][key];
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+    const key = element.getAttribute("data-i18n-alt");
+    if (translations[currentLanguage][key]) {
+      element.setAttribute("alt", translations[currentLanguage][key]);
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-content]").forEach((element) => {
+    const key = element.getAttribute("data-i18n-content");
+    if (translations[currentLanguage][key]) {
+      element.setAttribute("content", translations[currentLanguage][key]);
     }
   });
 

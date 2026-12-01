@@ -5,52 +5,72 @@
     {
       "title": "Shirin Tallafa wa Mata da Matasa",
       "description": "Gwamnatin Jihar Bauchi ta ƙaddamar da shirin tallafa wa mata da matasa guda 1,000 a ƙananan hukumomin Warji da Ningi, ta hanyar shirin da aka ware wa kuɗi har Naira miliyan 150.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Support Programme for Women and Young People",
+      "descriptionEn": "The Bauchi State Government launched a support programme for 1,000 women and young people in Warji and Ningi Local Government Areas, with an allocated budget of up to ₦150 million."
     },
     {
       "title": "Samar da Transfoma 32 a Ƙauyuka",
       "description": "An samar da transfoma guda 32 masu ƙarfin 500 KVA da 300 KVA domin taimaka wa al'ummomin karkara samun damar amfani da wutar lantarki ta babban layin wutar ƙasa.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Provision of 32 Transformers in Rural Communities",
+      "descriptionEn": "Thirty-two transformers, rated at 500 KVA and 300 KVA, were provided to help rural communities gain access to electricity from the national grid."
     },
     {
       "title": "Ƙaddamar da Gina Kasuwar Zamani ta Azare",
       "description": "Gwamnatin jihar ta ƙaddamar da aikin gina kasuwar zamani ta Azare. Tsarin kasuwar ya ƙunshi shaguna 648, wuraren sayar da kaya a fili, rumbunan ajiya, sashen kiwon kaji da ɗakunan sanyaya kaya.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Launch of the Construction of Azare Modern Market",
+      "descriptionEn": "The state government launched the construction of Azare Modern Market. The market plan includes 648 shops, open trading areas, warehouses, a poultry section and cold storage facilities."
     },
     {
       "title": "Amincewa da Naira Miliyan 514 don Wutar Lantarki a Karkara",
       "description": "Gwamnatin jihar ta amince da ware Naira miliyan 514 domin ayyukan samar da wutar lantarki a karkara. Shirin ya haɗa da mayar da al'ummomi 37 cikin tsarin wutar lantarki ta ƙasa da sayen transfoma da kayan haɗi domin al'ummomi 200.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "Approval of ₦514 Million for Rural Electrification",
+      "descriptionEn": "The state government approved ₦514 million for rural electrification projects. The programme includes reconnecting 37 communities to the national electricity grid and purchasing transformers and accessories for 200 communities."
     },
     {
       "title": "Shirin Yaƙi da Kwararar Hamada da Zaizayar Ƙasa",
       "description": "An samar da tsarin ayyuka tare da haɗin gwiwar masu ruwa da tsaki domin magance kwararowar hamada, sare dazuzzuka, zaizayar ƙasa da matsalolin ambaliyar ruwa a jihar.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Programme to Combat Desertification and Soil Erosion",
+      "descriptionEn": "A programme of activities was developed in collaboration with stakeholders to address desertification, deforestation, soil erosion and flooding challenges across the state."
     },
     {
       "title": "Ƙaddamar da Zangon Noma na 2022 da Tallafin Takin Zamani",
       "description": "Gwamnatin jihar ta ƙaddamar da sayar da takin zamani ga manoma kan farashi mai sauƙi, inda aka sanar da farashin buhun NPK mai nauyin 50kg kan Naira 15,000, yayin da Urea yake Naira 20,000.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Launch of the 2022 Farming Season and Subsidised Fertiliser Support",
+      "descriptionEn": "The state government launched the sale of subsidised fertiliser to farmers. The announced price was ₦15,000 for a 50kg bag of NPK and ₦20,000 for a bag of Urea."
     },
     {
       "title": "Amincewa da Naira Miliyan 44 domin Rigakafin Cututtukan Dabbobi",
       "description": "Gwamnatin jihar ta amince da Naira miliyan 44 domin yi wa dabbobi allurar rigakafi. An kuma sanar da shirin gina asibitin dabbobi na zamani a Ran Gate, Bauchi.",
-      "category": "Public Programmes"
+      "category": "Public Programmes",
+      "titleEn": "Approval of ₦44 Million for Animal Disease Vaccination",
+      "descriptionEn": "The state government approved ₦44 million for animal vaccination. Plans were also announced for the construction of a modern veterinary hospital at Ran Gate, Bauchi."
     },
     {
       "title": "Rantsar da Dokoki Guda 12",
       "description": "Gwamnatin jihar ta sanya hannu kan dokoki guda 12, waɗanda suka haɗa da kafa hukumomi da cibiyoyi a fannoni daban-daban, ciki har da tsaro, tallafa wa matasa, yawon buɗe ido, fansho da ilimi mai zurfi.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "Signing of 12 Laws",
+      "descriptionEn": "The state government signed 12 laws covering the establishment of agencies and institutions in various sectors, including security, youth support, tourism, pensions and higher education."
     },
     {
       "title": "Amincewa da Ƙarin Albashin Mafi Ƙaranci na Naira 30,000",
       "description": "Gwamnatin jihar ta amince da aiwatar da mafi ƙarancin albashi na Naira 30,000 ga ma’aikatan gwamnati masu matakin Grade Level 7 zuwa sama, daga ranar 1 ga Disamba 2022.",
-      "category": "Government Activities"
+      "category": "Government Activities",
+      "titleEn": "Approval of an Increased Minimum Wage of ₦30,000",
+      "descriptionEn": "The state government approved the implementation of a ₦30,000 minimum wage for public servants on Grade Level 7 and above, effective from 1 December 2022."
     },
     {
       "title": "Sa Hannu kan Yarjejeniyar Gina Asibitin Koyarwa na Jami’a",
       "description": "Gwamnatin jihar ta sanya hannu kan yarjejeniyar fahimtar juna da HP Capital domin shirin kafa asibitin koyarwa mai gadaje 250. An bayyana darajar jarin shirin a matsayin dala biliyan ɗaya; yarjejeniyar ba ta tabbatar da kammala aikin ba.",
-      "category": "Development Projects"
+      "category": "Development Projects",
+      "titleEn": "Signing of an Agreement for the Construction of a University Teaching Hospital",
+      "descriptionEn": "The state government signed a memorandum of understanding with HP Capital for a proposed 250-bed teaching hospital. The planned investment was reported to be valued at one billion US dollars; the agreement does not establish that the project was completed."
     }
   ]
 }
