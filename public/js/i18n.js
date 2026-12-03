@@ -4,7 +4,6 @@ const translations = {
     metaDescription: "BAUCHI DEVELOPMENT & LEADERSHIP is an independent public information platform documenting governance, development, policies, history and leadership in Bauchi State, Nigeria.",
     ogDescription: "Public information, governance, development, history and leadership in Bauchi State, Nigeria.",
     governmentLogoAlt: "Bauchi State Government logo",
-    apmLogoAlt: "APM logo",
     yakubuPhotoAlt: "Photo of Yakubu Adamu",
     heroEyebrow: "BAUCHI STATE • NIGERIA",
     home: "Home",
@@ -145,7 +144,6 @@ const translations = {
     metaDescription: "BAUCHI DEVELOPMENT & LEADERSHIP dandali ne mai zaman kansa da ke tattara bayanai kan shugabanci, ci gaba, manufofi, tarihi da ayyukan gwamnati a Jihar Bauchi, Najeriya.",
     ogDescription: "Bayanan jama’a, shugabanci, ci gaba, tarihi da manufofi a Jihar Bauchi, Najeriya.",
     governmentLogoAlt: "Tambarin Gwamnatin Jihar Bauchi",
-    apmLogoAlt: "Tambarin APM",
     yakubuPhotoAlt: "Hoton Yakubu Adamu",
     heroEyebrow: "JIHAR BAUCHI • NAJERIYA",
     founderEyebrow: "GAME DA MAƘARƊI",
@@ -362,20 +360,35 @@ if (languageButton) {
 applyLanguage();
 
 
-const menuButton = document.getElementById("language-menu-toggle");
-const menuContent = document.getElementById("language-menu-content");
+const menuButton = document.getElementById("nav-menu-toggle");
+const menuContent = document.getElementById("site-navigation");
 
 if (menuButton && menuContent) {
+  const closeNavigation = () => {
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation menu");
+    menuContent.hidden = true;
+  };
+
   menuButton.addEventListener("click", () => {
     const isOpen = menuButton.getAttribute("aria-expanded") === "true";
     menuButton.setAttribute("aria-expanded", String(!isOpen));
+    menuButton.setAttribute(
+      "aria-label",
+      isOpen ? "Open navigation menu" : "Close navigation menu"
+    );
     menuContent.hidden = isOpen;
   });
 
+  menuContent.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeNavigation);
+  });
+
   document.addEventListener("click", (event) => {
-    if (!event.target.closest(".language-menu")) {
-      menuButton.setAttribute("aria-expanded", "false");
-      menuContent.hidden = true;
-    }
+    if (!event.target.closest(".header-inner")) closeNavigation();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeNavigation();
   });
 }

@@ -275,8 +275,7 @@ footer p {
   gap: 10px;
 }
 
-.government-logo,
-.apm-logo {
+.government-logo {
   width: 55px;
   height: 55px;
   object-fit: contain;
@@ -292,10 +291,6 @@ footer p {
   justify-content: center;
 }
 
-.apm-logo {
-  justify-self: end;
-}
-
 .header-inner nav {
   justify-content: center;
 }
@@ -309,8 +304,7 @@ footer p {
     gap: 6px;
   }
 
-  .government-logo,
-  .apm-logo {
+  .government-logo {
     width: 46px;
     height: 46px;
   }
@@ -910,8 +904,7 @@ body::before {
   gap: 18px;
 }
 
-.government-logo,
-.apm-logo {
+.government-logo {
   width: 62px;
   height: 62px;
   object-fit: contain;
@@ -938,8 +931,7 @@ body::before {
     gap: 10px;
   }
 
-  .government-logo,
-  .apm-logo {
+  .government-logo {
     width: 48px;
     height: 48px;
     flex-basis: 48px;
@@ -1131,4 +1123,173 @@ body::before {
 
 #yakubu-content[hidden], .leadership-details[hidden] {
   display: none !important;
+}
+
+
+/* ===== Modern Bauchi Development & Leadership header ===== */
+.site-header {
+  background: rgba(255, 255, 255, .97);
+  border-bottom: 1px solid #e4ebe6;
+  box-shadow: 0 5px 22px rgba(12, 48, 32, .07);
+  z-index: 100;
+}
+
+.header-inner {
+  position: relative;
+  min-height: 104px;
+  padding: 13px 0;
+  display: block;
+}
+
+.header-brand {
+  width: 100%;
+  min-height: 78px;
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) 56px;
+  align-items: center;
+  gap: 18px;
+}
+
+.header-brand .government-logo {
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+  justify-self: start;
+  flex: none;
+}
+
+.header-brand .brand {
+  justify-self: center;
+  text-align: center;
+  color: #104b34;
+  font-size: clamp(19px, 2.5vw, 29px);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: .7px;
+  text-decoration: none;
+  text-shadow: 0 1px 0 rgba(255,255,255,.8);
+}
+
+.nav-menu-toggle {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  border-radius: 13px;
+  background: #10583b;
+  box-shadow: 0 5px 14px rgba(16, 88, 59, .2);
+  cursor: pointer;
+  justify-self: end;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.nav-menu-toggle:hover {
+  background: #083d2a;
+  transform: translateY(-2px);
+}
+
+.nav-menu-toggle span {
+  width: 25px;
+  height: 3px;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.nav-menu-toggle:focus-visible,
+.site-navigation a:focus-visible,
+.site-navigation button:focus-visible {
+  outline: 3px solid #d7a83e;
+  outline-offset: 3px;
+}
+
+.site-navigation {
+  position: absolute;
+  top: calc(100% - 2px);
+  right: 0;
+  z-index: 120;
+  width: min(310px, 90vw);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  padding: 13px;
+  border: 1px solid #e2eae4;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 16px 38px rgba(10, 40, 27, .18);
+}
+
+.site-navigation[hidden] {
+  display: none !important;
+}
+
+.site-navigation a {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 9px;
+  color: #173d2c;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s ease, color .2s ease;
+}
+
+.site-navigation a:hover {
+  background: #edf6f0;
+  color: #087443;
+}
+
+.site-navigation .language-toggle {
+  width: 100%;
+  min-height: 42px;
+  margin-top: 7px;
+  border: 0;
+  border-radius: 9px;
+  background: #10583b;
+  color: #fff;
+  font-weight: 800;
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    min-height: 78px;
+    padding: 9px 0;
+  }
+
+  .header-brand {
+    min-height: 62px;
+    grid-template-columns: 62px minmax(0, 1fr) 46px;
+    gap: 9px;
+  }
+
+  .header-brand .government-logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .header-brand .brand {
+    font-size: clamp(13px, 3.6vw, 19px);
+    letter-spacing: .2px;
+  }
+
+  .nav-menu-toggle {
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    gap: 5px;
+  }
+
+  .nav-menu-toggle span {
+    width: 22px;
+    height: 2.5px;
+  }
+
+  .site-navigation {
+    right: 0;
+    width: min(290px, 88vw);
+  }
 }
